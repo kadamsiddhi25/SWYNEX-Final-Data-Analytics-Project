@@ -1,0 +1,59 @@
+# Final Data Analytics Project
+## Employee Salary Analysis
+
+### 1. Introduction
+This project is completed as part of the Data Analytics Internship at SWYNEX. It combines data cleaning, exploratory data analysis and dashboard development into one complete analytics case study.
+
+### 2. Problem Statement
+The objective is to analyze employee salary data, understand the available information, identify meaningful patterns and present findings through an interactive dashboard.
+
+### 3. Dataset Information
+- Dataset Name: Employee Salary Dataset
+- File Format: CSV
+- Domain: Employee Analytics
+- Description: Employee-related information and salary details used for analysis.
+
+### 4. Data Cleaning and Preparation
+The dataset was inspected and prepared for analysis. The cleaning process involved checking missing values, duplicate records, data types and inconsistencies, and making the necessary corrections.
+
+### 5. Exploratory Data Analysis
+Exploratory Data Analysis was performed to understand the dataset, examine distributions and identify patterns and relationships among the available variables.
+
+### 6. Dashboard Development
+An interactive dashboard was developed using Microsoft Power BI to present the employee salary analysis through visualizations and filters.
+
+## 7. Key Business Insights
+
+Based on the analysis of 50 employee records, the following insights were identified:
+
+1. **Department-wise Analysis:** Marketing recorded the highest average monthly salary of 96,430.85, while Finance recorded the lowest average of 67,261.90.
+
+2. **City-wise Analysis:** Bangalore had the highest average monthly salary of 99,004.09, followed by Delhi with 93,332.47. Chennai recorded the lowest average salary of 57,379.60.
+
+3. **Gender-wise Analysis:** Female employees had an average monthly salary of 87,306.19, compared to 76,398.83 for male employees.
+
+4. **Experience Analysis:** Employees with 5–9 years of experience recorded the highest average salary of 97,074.83 among the experience groups. However, the correlation between experience and salary was very weak (0.074).
+
+5. **Education Analysis:** Employees with Master's qualifications recorded the highest average salary of 86,258.21, while PhD-qualified employees recorded the lowest average of 72,944.10.
+
+6. **Salary Distribution:** The overall average monthly salary was 82,288.80, while the median was 73,890.50. No salary outliers were detected using the IQR method.
+
+### Business Recommendations
+
+- Review salary structures across departments to understand differences in compensation.
+- Examine geographical salary variations when planning compensation policies.
+- Conduct further analysis of experience, qualifications and salary relationships.
+- Continue monitoring salary distribution to support transparent compensation decisions.
+
+**Note:** These findings describe the available 50-record dataset and should not be treated as proof of the causes of salary differences.
+
+### 8. Tools Used
+- Microsoft Power BI
+- CSV Dataset
+- GitHub
+
+### 9. Conclusion
+This project provided practical experience in the end-to-end data analytics process, from preparing and exploring data to creating an interactive dashboard and communicating meaningful findings.
+
+### 10. Internship Organization
+SWYNEX – Data Analytics Internship
